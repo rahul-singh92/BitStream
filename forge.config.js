@@ -5,6 +5,7 @@ const { FuseV1Options, FuseVersion } = require('@electron/fuses');
 module.exports = {
   packagerConfig: {
     asar: true,
+    executableName: 'bitstream',
     icon: path.join(__dirname, 'assets/icon'), // Auto-picks .icns (macOS) and .ico (Windows)
   },
   rebuildConfig: {},
