@@ -10,7 +10,10 @@ app.setName('BitStream');
 if (process.platform === 'win32') app.setAppUserModelId('com.bitstream.app');
 
 let win = null;
-
+if (require('electron-squirrel-startup')) {
+    app.quit();
+    return;
+}
 // Only one copy of the app at a time, otherwise two instances would overwrite each
 // other's saved download list.
 if (!app.requestSingleInstanceLock()) {
