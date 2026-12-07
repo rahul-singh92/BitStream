@@ -28,14 +28,6 @@ module.exports = {
         },
       },
     },
-    {
-      name: '@electron-forge/maker-rpm',
-      config: {
-        options: {
-          icon: path.join(__dirname, 'assets/icon.png'),
-        },
-      },
-    },
   ],
   plugins: [
     {
